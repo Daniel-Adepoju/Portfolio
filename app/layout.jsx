@@ -8,10 +8,10 @@ const eczar = Eczar({ subsets: ["latin"], weight: "400", variable: "--font-eczar
 const mukta = Mukta({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-mukta" })
 
 export const metadata = {
-  title: "ubiquitous",
-  description: "Welcome to my portfolio",
+  title: "Daniel | Software Developer",
+  description: "Portfolio of Daniel, a software developer building useful digital experiences.",
   icons: {
-    icon: [{ url: "Logo Files/For Web/Favicons/browser.png", type:"image/png" }],
+    icon: [{ url: "Logo Files/For Web/Favicons/browser.png", type: "image/png" }],
   },
 }
 

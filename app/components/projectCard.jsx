@@ -2,31 +2,60 @@
 import Link from "next/link"
 import useIntersection from "../components/useIntersection"
 import Image from "next/image"
+import { ArrowUpRight } from "lucide-react"
 
-const ProjectCard = ({ data, ...rest }) => {
+const ProjectCard = ({ data, index }) => {
+  console.log(data.url)
   return (
     <div
       suppressHydrationWarning
       ref={useIntersection("flip")}
-      className="card-reveal group w-[90%] mx-auto flex min-h-[300px] flex-col items-center overflow-hidden rounded-lg border border-white/10 bg-ash p-5  transition duration-300 hover:-translate-y-2 hover:border-gold/60"
+      className="card-reveal group flex min-h-[330px] flex-col overflow-hidden border border-white/10 bg-ash transition duration-300 hover:-translate-y-1 hover:border-gold/60 rounded-lg"
     >
-      <Image
-        width={500}
-        height={500}
-        className="mb-6 h-44 w-full object-contain transition duration-500 group-hover:scale-105"
-        src={`https://image.thum.io/get/width/800/${data.url}`}
-        alt={`${data.name} project preview`}
-      />
-      <span className="mb-5 text-xl capitalize text-white">{data.name}</span>
+      <div className="relative aspect-[16/9] overflow-hidden border-b border-white/10 bg-ink">
+        <Image
+          width={800}
+          height={450}
+          // unoptimized
+          className="h-full w-full object-cover opacity-80 transition duration-500 group-hover:scale-[1.03] group-hover:opacity-100"
+          src={`https://image.thum.io/get/width/900/crop/650/${data.url}`}
+          alt={`${data.name} project preview`}
+        />
 
-      <Link
-        target="_blank"
-        rel="noreferrer"
-        href={data.url}
-        className="mt-auto mx-auto font-semibold text-gray-600 tracking-3 inline-flex w-[90%] items-center justify-center border border-gold bg-gold px-4 py-2 font-display text-sm transition hover:bg-gold-light rounded-xl"
-      >
-        View Project
-      </Link>
+        <span className="absolute left-3 top-3 bg-ink/90 px-2 py-1 text-xs text-gold">
+          {String(index + 1).padStart(2, "0")}
+        </span>
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <div className="mb-4 flex items-start justify-between gap-3">
+          <h3 className="text-xl text-white">{data.name}</h3>
+          <Link
+            target="_blank"
+            rel="noreferrer"
+            href={data.url}
+            aria-label={`Open ${data.name}`}
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"
+          >
+            <ArrowUpRight
+              size={18}
+              aria-hidden="true"
+            />
+          </Link>
+        </div>
+        <ul
+          className="mt-auto flex flex-wrap gap-2"
+          aria-label={`${data.name} technology stack`}
+        >
+          {data.stack.map((technology) => (
+            <li
+              key={technology}
+              className="border border-white/10 px-2 py-1 text-xs text-white/60"
+            >
+              {technology}
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   )
 }
