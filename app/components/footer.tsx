@@ -1,6 +1,6 @@
-'use client'
+"use client"
 import { Mail, ArrowUpRight } from "lucide-react"
-import { FaGithub as Github, FaLinkedin as Linkedin } from "react-icons/fa";
+import { FaGithub as Github, FaLinkedin as Linkedin } from "react-icons/fa"
 
 function Footer() {
   return (
@@ -14,9 +14,9 @@ function Footer() {
           <h2 className="text-3xl text-white">Have a project in mind?</h2>
           <a
             className="mt-3 inline-flex items-center gap-2 text-white/60 transition hover:text-white"
-            href="mailto:dannymay116@gmail.com"
+            href="mailto:theofficialubiquitous@gmail.com"
           >
-            dannymay116@gmail.com{" "}
+            theofficialubiquitous@gmail.com{" "}
             <ArrowUpRight
               size={15}
               aria-hidden="true"
@@ -51,7 +51,7 @@ function Footer() {
             </a>
             <a
               className="inline-flex h-11 w-11 items-center justify-center border border-white/15 text-white/70 transition hover:border-gold hover:text-gold"
-              href="mailto:dannymay116@gmail.com"
+              href="mailto:theofficialubiquitous@gmail.com"
               aria-label="Email Daniel"
             >
               <Mail
@@ -60,9 +60,7 @@ function Footer() {
               />
             </a>
           </div>
-          <p className="text-xs text-white/45">
-            © {new Date().getFullYear()}.
-          </p>
+          <p className="text-xs text-white/45">© {new Date().getFullYear()}.</p>
         </div>
       </div>
     </footer>
