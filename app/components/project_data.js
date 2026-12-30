@@ -1,5 +1,11 @@
 const projectData = [
   {
+    name: "Ensus Academy",
+    url: "https://ensusacademy.com",
+    stack: ["NextJs", "TypeScript", "SQL"],
+  },
+
+  {
     name: "First Estates",
     url: "https://firstestates.vercel.app",
     stack: ["NextJs", "TypeScript", "SCSS", "Tailwind"],
@@ -14,7 +20,7 @@ const projectData = [
   {
     name: "Socrates",
     url: "https://socrates-murex.vercel.app/",
-    stack: ["NextJs","Vapi API", "Tailwind"],
+    stack: ["NextJs", "Vapi API", "Tailwind"],
   },
 
   {

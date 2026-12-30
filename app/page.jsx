@@ -28,9 +28,14 @@ function Home() {
             Hi, I'm Daniel, a software developer.
           </h1>
           <p className="-mt-3 text-sm text-white/40">Also known as Ubiquitous</p>
-          <p className="max-w-xl text-lg leading-relaxed text-white/60">
+          {/* <p className="max-w-xl text-md leading-relaxed text-white/60">
             During the long COVID-19 lockdown, I wrote my first {"Hello, World"} program, and I’ve
             loved programming ever since.
+          </p> */}
+          <p className="max-w-xl text-md leading-relaxed text-white/60">
+            I work across frontend and backend development, building scalable applications with
+            thoughtful design and solid engineering. I believe good software should do more than
+            look great; it should solve real problems.
           </p>
         </div>
       </section>
